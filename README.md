@@ -4,7 +4,7 @@ Builder in Hermosillo, Sonora, Mexico. Working at the intersection of AI tools, 
 
 ## What I'm building
 
-- **JVG-7X Framework** — experiments in structured context persistence, semantic anchoring, and cross-session consistency for AI systems.
+- **[JVG-7X Framework](https://github.com/jvg7xhermosillo-coder/jvg-7x-framework)** — experiments in structured context persistence, semantic anchoring, codename prompting, and cross-session consistency for AI systems.
 - **JVG-7X content** — short-form video and digital storytelling exploring identity, memory, and human-AI interaction.
 
 ## Focus areas
