@@ -1,22 +1,23 @@
 # Juan Vega — JVG 7X
 
-Builder in Hermosillo, Sonora, Mexico. Working at the intersection of local media, AI tools, and persistent context systems.
+Builder in Hermosillo, Sonora, Mexico. Working at the intersection of AI tools, digital content, and persistent context systems.
 
 ## What I'm building
 
-- **Mexico Daily News (Hermosillo)** — local news and community information for Hermosillo.
 - **JVG-7X Framework** — experiments in structured context persistence, semantic anchoring, and cross-session consistency for AI systems.
+- **JVG-7X content** — short-form video and digital storytelling exploring identity, memory, and human-AI interaction.
 
 ## Focus areas
 
 - AI agents and personal assistants
 - Context engineering and memory systems
-- Local media and digital publishing
+- Digital content and storytelling
 - Automation for everyday workflows
 
 ## Connect
 
 - GitHub: [@jvg7xhermosillo-coder](https://github.com/jvg7xhermosillo-coder)
+- TikTok: [@juanvega358](https://www.tiktok.com/@juanvega358)
 - Location: Hermosillo, Sonora, Mexico
 
 ---
