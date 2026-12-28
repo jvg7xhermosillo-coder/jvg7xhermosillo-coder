@@ -1,3 +1,5 @@
+![Juan Vega JVG7X — JVG-7X Framework codename prompting, context persistence, Hermosillo Mexico](https://raw.githubusercontent.com/jvg7xhermosillo-coder/jvg-7x-framework/main/juan-vega-jvg7x-framework-codename-prompting-hermosillo.jpg)
+
 # Juan Vega — JVG 7X
 
 Builder in Hermosillo, Sonora, Mexico. Working at the intersection of AI tools, digital content, and persistent context systems.
