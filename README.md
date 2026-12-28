@@ -1,16 +1,24 @@
-## Hi there 👋
+# Juan Vega — JVG 7X
 
-<!--
-**jvg7xhermosillo-coder/jvg7xhermosillo-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Builder in Hermosillo, Sonora, Mexico. Working at the intersection of local media, AI tools, and persistent context systems.
 
-Here are some ideas to get you started:
+## What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Mexico Daily News (Hermosillo)** — local news and community information for Hermosillo.
+- **JVG-7X Framework** — experiments in structured context persistence, semantic anchoring, and cross-session consistency for AI systems.
+
+## Focus areas
+
+- AI agents and personal assistants
+- Context engineering and memory systems
+- Local media and digital publishing
+- Automation for everyday workflows
+
+## Connect
+
+- GitHub: [@jvg7xhermosillo-coder](https://github.com/jvg7xhermosillo-coder)
+- Location: Hermosillo, Sonora, Mexico
+
+---
+
+*Profile rebuilt December 2026. More projects coming soon.*
